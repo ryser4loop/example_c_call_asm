@@ -1,0 +1,6 @@
+一个能打印Helloworld的简单的程序。
+但是不用printf，使用汇编语言替代运行库调用Linux Syscall
+相比依赖C运行库的Helloworld程序，缩小了最大8566%！（doge
+
+Linux Only，架构仅支持x86_64和i386
+依赖：gcc，binutils(gnu ld)，nasm（别问为什么用nasm，问就是不想用att语法写）
